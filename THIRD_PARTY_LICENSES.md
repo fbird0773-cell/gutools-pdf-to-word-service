@@ -1,9 +1,13 @@
 # Third Party Licenses
 
-Planned runtime dependencies:
+Runtime dependencies declared in `requirements.txt`:
 
-- PyMuPDF
-- python-docx
-- Flask
+| Package | License notes |
+| --- | --- |
+| Flask | BSD-3-Clause license. |
+| PyMuPDF | GNU AGPL v3.0 or commercial license. This repository follows the AGPL open-source path. |
+| python-docx | MIT license. |
 
-Exact versions and license notes must be verified before public release.
+This repository is licensed as `AGPL-3.0-or-later` to align with the AGPL requirements of the PDF processing dependency path used by this service.
+
+The dependency list is intentionally minimal. Exact installed versions should be recorded during deployment release checks.
